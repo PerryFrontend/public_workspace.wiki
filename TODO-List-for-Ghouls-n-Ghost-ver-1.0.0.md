@@ -13,6 +13,7 @@
 ## Would Be Cool if...
 
 - [ ] Add projectiles
+- [ ] Add an enemy
 - [ ] Clean the coin collect sound effect using Audacity
 - [ ] Add controller support
 - [ ] Add Michael Jackson sprite from Sega Genesis
