@@ -18,7 +18,7 @@ I'm mainly a frontend developer so I've never had the opportunity to learn how t
 
 ## MUST
 
-- [ ] Add Arthur (main character) Sprite using photopea
+- [x] Add Arthur (main character) Sprite using photopea
 - [ ] Add player functionality
   - [x] Run
   - [x] Horizontal Jump
