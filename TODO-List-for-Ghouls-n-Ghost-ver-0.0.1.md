@@ -52,6 +52,7 @@ I'm mainly a frontend developer so I've never had the opportunity to learn how t
     - [ ] Spawn
     - [ ] Move towards player
 - [x] Add a debug mode so that I can make sure everything is going as planned
+- [ ] Create a WIP Game Title and an elevator pitch for the game
 
 ## Would Be Cool if...
 - [ ] Add State machine
