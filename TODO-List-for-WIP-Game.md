@@ -62,6 +62,7 @@ I'm mainly a frontend developer so I've never had the opportunity to learn how t
 ## Other 
 - Version Control, releases, and tags with github
 - Is it possible to autosave in godot???
+- Is it possible to add a mute mic button on OBS???? Because there are times when I want to clear my throat without bothering everyone :/
 
 ## Milestones
 
