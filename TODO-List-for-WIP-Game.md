@@ -47,7 +47,7 @@ I'm mainly a frontend developer so I've never had the opportunity to learn how t
   - [x] metal object hit clank
 - [ ] Add Music
   - [ ] Stage Music
-  - [ ] Lose game music
+  - [x] Lose game music
 - [ ] Add Enemies
   - [ ] add weak enemy (1x)
   - [ ] add strong enemy (1x)
