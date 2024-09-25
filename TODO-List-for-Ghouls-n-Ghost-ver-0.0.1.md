@@ -51,6 +51,7 @@ I'm mainly a frontend developer so I've never had the opportunity to learn how t
   - [ ] logic
     - [ ] Spawn
     - [ ] Move towards player
+- [ ] Add a debug mode so that I can make sure everything is going as planned
 
 ## Would Be Cool if...
 - [ ] Add State machine
