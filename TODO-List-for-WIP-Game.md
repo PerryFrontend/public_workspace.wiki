@@ -4,14 +4,6 @@
 
 I'm mainly a frontend developer so I've never had the opportunity to learn how to develop a game. It seemed interesting so I decided to make Super Ghoul's n Ghost.
 
-## ゲームを作成する理由とは？
-
-僕は主にフロントエンド開発をしてますがゲームを作ったことなく、おもしろそうなので大好きな超魔界村を作ろうと思いました。
-
-## 目標
-
-- [ ] 少なくとも一つのプレイできるステージを作れば嬉しいです！
-
 ## Goal
 
 - To make one stage that is playable with a start and end
