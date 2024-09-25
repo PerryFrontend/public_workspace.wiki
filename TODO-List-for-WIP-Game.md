@@ -68,6 +68,7 @@ I'm mainly a frontend developer so I've never had the opportunity to learn how t
   - [ ] Pause menu
 - [ ] Parallax scrolling
 - [ ] Allow player one Prince of Persia: Sands of Time-like per stage
+- [ ] Add load/save logic which will go back to previously played stage
 
 ## Other 
 - Version Control, releases, and tags with github
