@@ -61,6 +61,7 @@ I'm mainly a frontend developer so I've never had the opportunity to learn how t
 
 ## Other 
 - Version Control, releases, and tags with github
+- Is it possible to autosave in godot???
 
 ## Milestones
 
@@ -72,3 +73,4 @@ Decide to switch to Godot Engine because I want to reduce gamedev struggles by w
 
 ### 2024/9/14 
 Very low expectations first Twitch stream working on my game using godot! 1 viewer! ٩(ˊᗜˋ*)و 
+
