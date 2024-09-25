@@ -14,44 +14,53 @@ I'm mainly a frontend developer so I've never had the opportunity to learn how t
 
 ## Goal
 
-- [ ] To AT LEAST make one stage that is playable
+- To make one stage that is playable with a start and end
 
 ## MUST
 
-- [ ] Add Arthur Sprite using photopea
-- [ ] Add SFX to animation
-  - [ ] jump
-  - [ ] throw
-  - [ ] enemy hit
-  - [ ] metal object hit clank
-- [ ] Add proper animations and functionality to player
-  - [ ] Jump
-  - [ ] Run
-  - [ ] Double Jump
+- [ ] Add Arthur (main character) Sprite using photopea
+- [ ] Add player functionality
+  - [x] Run
+  - [x] Horizontal Jump
+  - [x] Vertical Jump
+  - [x] Horizontal Double Jump
+  - [x] Vertical Double Jump
   - [ ] Crouching
   - [ ] Throw weapon
   - [ ] Crouch throw weapon
-- [ ] Add music
+- [ ] HUD
+  - [ ] Show a lives counter
+- [ ] Game logic
+  - [ ] If player falls to the abyss, LOSE!
+  - [ ] If player gets hit by enemy, LOSE!
+  - [ ] If player loses all lives, display GAME OVER screen!
+- [ ] Add SFX to animation
+  - [ ] jump
+  - [x] throw
+  - [ ] enemy hit
+  - [x] metal object hit clank
+- [ ] Add Music
   - [ ] Stage Music
   - [ ] Lose game music
-- [ ] Lose logic
-- [ ] Enemy logic
-  - [ ] Spawn
-  - [ ] Move towards player
-- [ ] Enemies
-  - [ ] weak enemy (1x)
-  - [ ] strong enemy (1x)
+- [ ] Add Enemies
+  - [ ] add weak enemy (1x)
+  - [ ] add strong enemy (1x)
+  - [ ] logic
+    - [ ] Spawn
+    - [ ] Move towards player
 
 ## Would Be Cool if...
 - [ ] Add State machine
 - [ ] Add controller support
 - [ ] Add Michael Jackson sprite from Sega Genesis
 - [ ] Make a Game Design Document
+- [ ] Add a Stage 1 Boss Character (Michael Jackson????)
 - [ ] Menus
   - [ ] Start menu
   - [ ] Pause menu
 - [ ] Parallax scrolling
 - [ ] Allow player one Prince of Persia: Sands of Time-like per stage
+- [ ]
 
 ## Other 
 - Version Control, releases, and tags with github
