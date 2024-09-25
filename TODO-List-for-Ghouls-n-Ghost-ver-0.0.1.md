@@ -28,6 +28,9 @@ I'm mainly a frontend developer so I've never had the opportunity to learn how t
   - [ ] Crouching
   - [ ] Throw weapon
   - [ ] Crouch throw weapon
+- [ ] Tilemap Stage
+  - [ ] Add proper stage 1
+  - [ ] Add pillars to jump on to test jump accuracy and game feel
 - [ ] HUD
   - [ ] Show a lives counter
 - [ ] Game logic
