@@ -17,6 +17,7 @@ I'm mainly a frontend developer so I've never had the opportunity to learn how t
 ## Goal
 
 - [ ] To AT LEAST make one stage that is playable
+
 ## MUST
 
 - [ ] Add Arthur Sprite using photopea
@@ -29,21 +30,22 @@ I'm mainly a frontend developer so I've never had the opportunity to learn how t
   - [ ] Jump
   - [ ] Run
   - [ ] Double Jump
-- [ ] Add background music
-- [ ] Make a Game Design Document
+- [ ] Add music
+  - [ ] Stage Music
+  - [ ] Lose game music
 - [ ] Parallax scrolling
-- [ ] Start menu
-- [ ] Pause menu
-- [ ] Enemy 
+- [ ] Menus
+  - [ ] Start menu
+  - [ ] Pause menu
+- [ ] Enemies
+  - [ ] weak enemy (1x)
+  - [ ] strong enemy (1x)
 
 ## Would Be Cool if...
-
-- [ ] Add projectiles
-- [ ] Add an enemy
-- [ ] Clean the coin collect sound effect using Audacity
+- [ ] Add State machine
 - [ ] Add controller support
 - [ ] Add Michael Jackson sprite from Sega Genesis
-- [ ] 
+- [ ] Make a Game Design Document
 
 ## Other 
 - Version Control, releases, and tags with github
