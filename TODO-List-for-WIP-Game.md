@@ -65,7 +65,17 @@ I'm mainly a frontend developer so I've never had the opportunity to learn how t
   - [ ] Pause menu
 - [ ] Parallax scrolling
 - [ ] Allow player one Prince of Persia: Sands of Time-like per stage
-- [ ]
 
 ## Other 
 - Version Control, releases, and tags with github
+
+## Milestones
+
+### 2024/9/9
+Start making my game using Unreal Engine
+
+### 2024/9/13 
+Decide to switch to Godot Engine because I want to reduce gamedev struggles by working with Git (Version Control System)
+
+### 2024/9/14 
+Very low expectations first Twitch stream working on my game using godot! 1 viewer! ٩(ˊᗜˋ*)و 
