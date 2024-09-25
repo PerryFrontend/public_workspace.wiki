@@ -53,6 +53,7 @@ I'm mainly a frontend developer so I've never had the opportunity to learn how t
   - [ ] Start menu
   - [ ] Pause menu
 - [ ] Parallax scrolling
+- [ ] Allow player one Prince of Persia: Sands of Time-like per stage
 
 ## Other 
 - Version Control, releases, and tags with github
