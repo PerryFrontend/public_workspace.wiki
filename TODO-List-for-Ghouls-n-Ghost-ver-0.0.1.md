@@ -1,7 +1,5 @@
 # Super Ghouls n Ghost Clone (超魔界村)
 
-[READMEの日本語版はこちらです](./README-ja.md)
-
 ## Why make a game?
 
 I'm mainly a frontend developer so I've never had the opportunity to learn how to develop a game. It seemed interesting so I decided to make Super Ghoul's n Ghost.
