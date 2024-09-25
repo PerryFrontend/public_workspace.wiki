@@ -34,9 +34,6 @@ I'm mainly a frontend developer so I've never had the opportunity to learn how t
   - [ ] Stage Music
   - [ ] Lose game music
 - [ ] Parallax scrolling
-- [ ] Menus
-  - [ ] Start menu
-  - [ ] Pause menu
 - [ ] Enemies
   - [ ] weak enemy (1x)
   - [ ] strong enemy (1x)
@@ -46,6 +43,9 @@ I'm mainly a frontend developer so I've never had the opportunity to learn how t
 - [ ] Add controller support
 - [ ] Add Michael Jackson sprite from Sega Genesis
 - [ ] Make a Game Design Document
+- [ ] Menus
+  - [ ] Start menu
+  - [ ] Pause menu
 
 ## Other 
 - Version Control, releases, and tags with github
