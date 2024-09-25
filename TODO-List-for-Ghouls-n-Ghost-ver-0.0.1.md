@@ -20,13 +20,21 @@ I'm mainly a frontend developer so I've never had the opportunity to learn how t
 ## MUST
 
 - [ ] Add Arthur Sprite using photopea
-- [ ] Add SFX to jumping
+- [ ] Add SFX to animation
+  - [ ] jump
+  - [ ] throw
+  - [ ] enemy hit
+  - [ ] metal object hit clank
 - [ ] Add proper animations and functionality to player
   - [ ] Jump
   - [ ] Run
   - [ ] Double Jump
 - [ ] Add background music
 - [ ] Make a Game Design Document
+- [ ] Parallax scrolling
+- [ ] Start menu
+- [ ] Pause menu
+- [ ] Enemy 
 
 ## Would Be Cool if...
 
@@ -35,3 +43,7 @@ I'm mainly a frontend developer so I've never had the opportunity to learn how t
 - [ ] Clean the coin collect sound effect using Audacity
 - [ ] Add controller support
 - [ ] Add Michael Jackson sprite from Sega Genesis
+- [ ] 
+
+## Other 
+- Version Control, releases, and tags with github
