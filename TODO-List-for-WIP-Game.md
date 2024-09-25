@@ -25,10 +25,20 @@ I'm mainly a frontend developer so I've never had the opportunity to learn how t
   - [ ] Add pillars to jump on to test jump accuracy and game feel
 - [ ] HUD
   - [ ] Show a lives counter
+- [ ] Make a Management System
+  - [ ] Need to add: 
+    - [ ] lives counter
+    - [ ] continues counter
+    - [ ] weapon on screen counter
+    - [ ] lives counter
+  - [ ] Add a continues counter
+
 - [ ] Game logic
   - [ ] If player falls to the abyss, LOSE!
   - [ ] If player gets hit by enemy, LOSE!
-  - [ ] If player loses all lives, display GAME OVER screen!
+  - [ ] If player loses all lives, display GAME OVER screen
+    - On GAME OVER screen, if the user selects CONTINUE?!, the game will dedut one continue and start at the beginning of stage
+    - On GAME OVER screen, if the user selects "Go Back to Title Screen", send user back to the title screen
 - [ ] Add SFX to animation
   - [ ] jump
   - [x] throw
