@@ -30,10 +30,16 @@ I'm mainly a frontend developer so I've never had the opportunity to learn how t
   - [ ] Jump
   - [ ] Run
   - [ ] Double Jump
+  - [ ] Crouching
+  - [ ] Throw weapon
+  - [ ] Crouch throw weapon
 - [ ] Add music
   - [ ] Stage Music
   - [ ] Lose game music
-- [ ] Parallax scrolling
+- [ ] Lose logic
+- [ ] Enemy logic
+  - [ ] Spawn
+  - [ ] Move towards player
 - [ ] Enemies
   - [ ] weak enemy (1x)
   - [ ] strong enemy (1x)
@@ -46,6 +52,7 @@ I'm mainly a frontend developer so I've never had the opportunity to learn how t
 - [ ] Menus
   - [ ] Start menu
   - [ ] Pause menu
+- [ ] Parallax scrolling
 
 ## Other 
 - Version Control, releases, and tags with github
