@@ -1,5 +1,8 @@
 # Super Ghouls n Ghost Clone (超魔界村)
 
+<img width="246" alt="deleteme" src="https://github.com/user-attachments/assets/8915f94b-8944-459d-a316-04905d36a649">
+
+
 ## Why make a game?
 
 I'm mainly a frontend developer so I've never had the opportunity to learn how to develop a game. It seemed interesting so I decided to make Super Ghoul's n Ghost.
