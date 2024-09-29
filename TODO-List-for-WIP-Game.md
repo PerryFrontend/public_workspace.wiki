@@ -1,6 +1,6 @@
 # Super Ghouls n Ghost Clone (超魔界村)
 
-<img width="246" alt="deleteme" src="https://github.com/user-attachments/assets/8915f94b-8944-459d-a316-04905d36a649">
+<img width="694" alt="deleteme" src="https://github.com/user-attachments/assets/8e177d6b-616f-4917-984d-64c11744c577">
 
 
 ## Why make a game?
