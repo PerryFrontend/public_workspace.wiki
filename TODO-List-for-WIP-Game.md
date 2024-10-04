@@ -2,14 +2,21 @@
 
 <img width="694" alt="deleteme" src="https://github.com/user-attachments/assets/8e177d6b-616f-4917-984d-64c11744c577">
 
+## What is Super Ghouls n Ghost?
+
+- Difficult side scroller for SNES
+- [Wikipedia](https://en.wikipedia.org/wiki/Super_Ghouls_%27n_Ghosts)
+- The actual game on SNES emulator ([playable on PC  browser only](https://www.retrogames.cz/play_1059-SNES.php))
 
 ## Why make a game?
 
-I'm mainly a frontend developer so I've never had the opportunity to learn how to develop a game. It seemed interesting so I decided to make Super Ghoul's n Ghost.
+I'm mainly a frontend developer so I've never had the opportunity to learn how to develop a game. It seemed interesting so I decided to make Super Ghoul's n Ghost. 
 
 ## Goal
 
 - To make one stage that is playable with a start and end
+
+# TODO (Current Progress)
 
 ## MUST
 
