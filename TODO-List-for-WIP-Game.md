@@ -12,6 +12,8 @@
 
 I'm mainly a frontend developer so I've never had the opportunity to learn how to develop a game. It seemed interesting so I decided to make Super Ghoul's n Ghost. I'm currently [streaming my progress on twitch](twitch.tv/perry_frontend). Wish me luck!
 
+Also, added a State machine design document for the main character using figma: https://www.figma.com/board/fgZNlvGjQ4IUodw0UtE1vd/User-Flow-Diagram?node-id=0-1&node-type=canvas&t=DrDllv49SRuGgHZD-0
+
 ## Goal
 
 - To make one stage that is playable with a start and end
@@ -98,4 +100,4 @@ Decide to switch to Godot Engine because I want to reduce gamedev struggles by w
 Very low expectations first Twitch stream working on my game using godot! 1 viewer! ٩(ˊᗜˋ*)و 
 
 # Godot Questions
-- Adding signals to Global is bad practice?? When adding signals to global and referring to them in other scenes, the FPS drops...
+- [ ] Adding signals to Global is bad practice?? When adding signals to global and referring to them in other scenes, the FPS drops...
