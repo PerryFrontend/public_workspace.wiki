@@ -10,7 +10,7 @@
 
 ## Why make a game?
 
-I'm mainly a frontend developer so I've never had the opportunity to learn how to develop a game. It seemed interesting so I decided to make Super Ghoul's n Ghost. 
+I'm mainly a frontend developer so I've never had the opportunity to learn how to develop a game. It seemed interesting so I decided to make Super Ghoul's n Ghost. I'm currently [streaming my progress on twitch](twitch.tv/perry_frontend). Wish me luck!
 
 ## Goal
 
