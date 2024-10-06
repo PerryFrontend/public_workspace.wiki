@@ -82,6 +82,7 @@ Also, added a State machine design document for the main character using figma: 
 - [ ] Parallax scrolling
 - [ ] Allow player one Prince of Persia: Sands of Time-like per stage
 - [ ] Add load/save logic which will go back to previously played stage
+- [ ] When defeating an enemy, the Wilhelm Scream plays (Only in dev mode, maybe?)
 
 ## Other 
 - Version Control, releases, and tags with github
