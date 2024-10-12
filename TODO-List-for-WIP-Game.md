@@ -23,15 +23,20 @@ Also, added a State machine design document for the main character using figma: 
 ## MUST
 
 - [x] Add Arthur (main character) Sprite using photopea
-- [ ] Add player functionality
+- [x] Add player functionality
   - [x] Run
   - [x] Horizontal Jump
   - [x] Vertical Jump
   - [x] Horizontal Double Jump
   - [x] Vertical Double Jump
-  - [ ] Crouching
-  - [ ] Throw weapon
-  - [ ] Crouch throw weapon
+  - [x] Crouching
+  - [x] Throw weapon
+  - [x] Crouch throw weapon
+- [ ] Add enemy functionality
+  - [ ] Attack
+  - [ ] Idle
+  - [ ] Walking / Dancing
+  - [ ] Flying
 - [ ] Tilemap Stage
   - [ ] Add proper stage 1
   - [ ] Add pillars to jump on to test jump accuracy and game feel
@@ -71,7 +76,7 @@ Also, added a State machine design document for the main character using figma: 
 - [ ] After 80% progress, lets make screenshots!
 
 ## Would Be Cool if...
-- [ ] Add State machine
+- [x] Add State machine
 - [ ] Add controller support
 - [ ] Add Michael Jackson sprite from Sega Genesis
 - [ ] Make a Game Design Document
