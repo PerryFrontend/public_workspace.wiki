@@ -105,5 +105,9 @@ Decide to switch to Godot Engine because I want to reduce gamedev struggles by w
 ### 2024/9/14 
 Very low expectations first Twitch stream working on my game using godot! 1 viewer! ٩(ˊᗜˋ*)و 
 
+### 2024/10/12 
+- Completed my player state machine
+- I got 20 twitch followers! I'm slowly getting used to streaming. Thank you so much everyone!
+
 # Godot Questions
 - [ ] Adding signals to Global is bad practice?? When adding signals to global and referring to them in other scenes, the FPS drops...
