@@ -37,8 +37,21 @@ Also, added a State machine design document for the main character using figma: 
   - [ ] Idle
   - [ ] Walking / Dancing
   - [ ] Flying
+- [ ] Add enemies
+  - [ ] Medusa head
+  - [ ] Red Armerer
+  - [ ] Boss 1
+  - [ ] Short enemy (for crouch attack)
+  - [ ] Mudmen-like enemy (forever spawning)
+- [ ] Add weapons
+  - [ ] Make weapons pickup-able
+  - [ ] add lance
+  - [ ] Castlevania whip
+  - [ ] Sword
+  - [ ] Troll weapon 1
+  - [ ] Troll weapon 2
 - [ ] Tilemap Stage
-  - [ ] Add proper stage 1
+  - [ ] design a proper stage 1
   - [ ] Add pillars to jump on to test jump accuracy and game feel
 - [ ] HUD
   - [ ] Show a lives counter
@@ -49,7 +62,6 @@ Also, added a State machine design document for the main character using figma: 
     - [ ] weapon on screen counter
     - [ ] lives counter
   - [ ] Add a continues counter
-
 - [ ] Game logic
   - [x] If player falls to the abyss, LOSE!
   - [x] If player gets hit by enemy, LOSE!
