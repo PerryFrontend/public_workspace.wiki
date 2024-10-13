@@ -40,6 +40,7 @@ Also, added a State machine design document for the main character using figma: 
 - [ ] Add enemies
   - [ ] Medusa head
   - [ ] Red Armerer
+  - [ ] Crow that fly and chase player
   - [ ] Boss 1
   - [ ] Short enemy (for crouch attack)
   - [ ] Mudmen-like enemy (forever spawning)
