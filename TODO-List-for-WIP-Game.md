@@ -103,8 +103,6 @@ Also, added a State machine design document for the main character using figma: 
 
 ## Other 
 - Version Control, releases, and tags with github
-- Is it possible to autosave in godot???
-- Is it possible to add a mute mic button on OBS???? Because there are times when I want to clear my throat without bothering everyone :/
 
 ## Milestones
 
@@ -118,8 +116,5 @@ Decide to switch to Godot Engine because I want to reduce gamedev struggles by w
 Very low expectations first Twitch stream working on my game using godot! 1 viewer! ٩(ˊᗜˋ*)و 
 
 ### 2024/10/12 
-- Completed my player state machine
-- I got 20 twitch followers! I'm slowly getting used to streaming. Thank you so much everyone!
-
-# Godot Questions
-- [ ] Adding signals to Global is bad practice?? When adding signals to global and referring to them in other scenes, the FPS drops...
+- Completed my player state machine! Feels good to move and maneuver 
+- I got 20 twitch followers! I'm slowly getting used to streaming. Thank you so much everyone for giving advice about gamedev and twitch!
