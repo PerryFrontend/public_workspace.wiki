@@ -87,6 +87,10 @@ Also, added a State machine design document for the main character using figma: 
 - [x] Add a debug mode so that I can make sure everything is going as planned
 - [ ] Create a WIP Game Title and an elevator pitch for the game
 - [ ] After 80% progress, lets make screenshots!
+- [ ] polish up the player movement 
+  - [ ] when holding left and right...
+  - [ ] when mashing the throwing weapons standing up and then hit crouch while standing...
+  - [ ] Pause for a moment when double jumping
 
 ## Would Be Cool if...
 - [x] Add State machine
