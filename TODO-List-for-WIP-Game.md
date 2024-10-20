@@ -1,16 +1,16 @@
-# Super Ghouls n Ghost Clone (超魔界村)
+# Ghosts 'n Goblins Inspired Gave (超魔界村)
 
 <img width="694" alt="deleteme" src="https://github.com/user-attachments/assets/8e177d6b-616f-4917-984d-64c11744c577">
 
-## What is Super Ghouls n Ghost?
+## What is Ghosts 'n Goblins?
 
-- Difficult side scroller for SNES
+- Difficult side scrolling game
 - [Wikipedia](https://en.wikipedia.org/wiki/Super_Ghouls_%27n_Ghosts)
 - The actual game on SNES emulator ([playable on PC  browser only](https://www.retrogames.cz/play_1059-SNES.php))
 
 ## Why make a game?
 
-I'm mainly a frontend developer so I've never had the opportunity to learn how to develop a game. It seemed interesting so I decided to make Super Ghoul's n Ghost. I'm currently [streaming my progress on twitch](twitch.tv/perry_frontend). Wish me luck!
+I'm mainly a frontend developer so I've never had the opportunity to learn how to develop a game. It seemed interesting so I decided to make Ghosts 'n Goblins inspired game. I'm currently [streaming my progress on twitch](twitch.tv/perry_frontend). Wish me luck!
 
 Also, added a State machine design document for the main character using figma: https://www.figma.com/board/fgZNlvGjQ4IUodw0UtE1vd/User-Flow-Diagram?node-id=0-1&node-type=canvas&t=DrDllv49SRuGgHZD-0
 
