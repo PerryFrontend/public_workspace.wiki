@@ -32,14 +32,14 @@ Also, added a State machine design document for the main character using figma: 
   - [x] Crouching
   - [x] Throw weapon
   - [x] Crouch throw weapon
-- [ ] Add enemy functionality
-  - [ ] Attack
-  - [ ] Idle
-  - [ ] Walking / Dancing
-  - [ ] Flying
-- [ ] Add enemies
-  - [ ] Medusa head
-  - [ ] Red Armerer
+- [x] Add enemy functionality
+  - [x] Attack
+  - [x] Idle
+  - [x] Walking / Dancing
+  - [x] Flying
+- [x] Add enemies
+  - [x] Medusa head
+  - [x] Red Armerer
   - [ ] Crow that fly and chase player
   - [ ] Boss 1
   - [ ] Short enemy (for crouch attack)
