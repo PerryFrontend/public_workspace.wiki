@@ -90,6 +90,7 @@ Also, added a State machine design document for the main character using figma: 
   - [ ] Pause for a moment when double jumping
 
 ## Would Be Cool if...
+- [ ] Make a WIP game name
 - [x] Add State machine
 - [ ] Add controller support
 - [ ] Add Michael Jackson sprite from Sega Genesis
