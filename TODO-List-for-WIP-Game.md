@@ -40,17 +40,19 @@ Also, added a State machine design document for the main character using figma: 
 - [x] Add enemies
   - [x] Medusa head
   - [x] Red Armerer
-  - [ ] Crow that fly and chase player
+  - [x] Bee that fly and chase player
   - [ ] Boss 1
   - [ ] Short enemy (for crouch attack)
-  - [ ] Mudmen-like enemy (forever spawning)
+  - [x] Zombies (forever spawning)
 - [ ] Add weapons
   - [ ] Make weapons pickup-able
   - [ ] add lance
   - [ ] Castlevania whip
   - [ ] Sword
-  - [ ] Troll weapon 1
+  - [ ] Troll weapon 1 (Weapon that throws backwards)
   - [ ] Troll weapon 2
+  - [ ] Troll enemy spells
+    - [ ] An attack spell that switches your direction inputs
 - [ ] Tilemap Stage
   - [ ] design a proper stage 1
   - [ ] Add pillars to jump on to test jump accuracy and game feel
