@@ -1,4 +1,4 @@
-# Ghosts 'n Goblins Inspired Gave (超魔界村)
+# Ghosts 'n Goblins Inspired Game (超魔界村)
 
 <img width="694" alt="deleteme" src="https://github.com/user-attachments/assets/8e177d6b-616f-4917-984d-64c11744c577">
 
