@@ -68,25 +68,20 @@ Also, added a State machine design document for the main character using figma: 
 - [ ] Game logic
   - [x] If player falls to the abyss, LOSE!
   - [x] If player gets hit by enemy, LOSE!
-  - [ ] If weapon hits enemy, remove enemy and weapon
+  - [x] If weapon hits enemy, remove enemy and weapon
   - [ ] If player loses all lives, display GAME OVER screen
     - On GAME OVER screen, if the user selects CONTINUE?!, the game will dedut one continue and start at the beginning of stage
     - On GAME OVER screen, if the user selects "Go Back to Title Screen", send user back to the title screen
 - [ ] Add SFX to animation
   - [ ] jump
-  - [x] throw
-  - [ ] enemy hit
-  - [x] metal object hit clank
+  - [ ] throw
+  - [x] enemy hit
+  - [ ] metal object hit clank
 - [ ] Add Music
   - [ ] Stage Music
   - [x] Lose game music
-- [ ] Add Enemies
-  - [ ] add weak enemy (1x)
-  - [ ] add strong enemy (1x)
-  - [ ] logic
-    - [ ] Spawn
-    - [ ] Move towards player
-- [x] Add a debug mode so that I can make sure everything is going as planned
+- [ ] Add a debug mode so that I can make sure everything is going as planned
+  - [ ] When player hits konami code, display debug mode (↑ ↑ ↓ ↓ ← → ← → B A)
 - [ ] Create a WIP Game Title and an elevator pitch for the game
 - [ ] After 80% progress, lets make screenshots!
 - [ ] polish up the player movement 
