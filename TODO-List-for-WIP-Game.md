@@ -85,6 +85,34 @@ Also, added a State machine design document for the main character using figma: 
 - [ ] add spawn points for enemies on stage (might need to make a component for this?)
 - [ ] Prevent zombies from falling off stage
 
+## Bonus:
+- make platforms going in a circle to navigate through
+- prevent zombies from walking off edge
+- to be continued screen
+- stage select for stage two
+- button setup like in fighting games
+- pause menu with an options for buttons and screen and go to title screen
+- alt enter makes the game full screen?
+- points counter 
+- make metal Medusa that can't die and does a clank sound when hit with a weapon 
+- when boss starts, lock screen so that player can't go all the way back
+- add a teaser for after defeating the boss, pick between two paths. Easy and hard stage, like Castlevania 3
+- street defeating the boss: Next, cut scene starts. the player walks off screen and fade to black
+- mini-boss: firebrand
+  - he is sleeping
+  - if hit, HE IS A HUGE PROBLEM 
+  - similar to the witch
+  - have him spawn between 20 different locations 
+- make player have 2 health points and change clothes after getting hit 
+- a potion you drink that reverses your controls 
+- after godot logo, display a "made by PerryFrontend" logo
+- boss stage with camera locked. After boss fight, orb falls down and web collected, player walks off and screen fades
+- after defeating boss, key drops down. Main character walks forward and screen fades away 
+- screen transition jumping between scenes 
+- add a stage intro of arthur jumping over something with double jump🙏
+- [scrap]adding a whip weapon 
+- [scrap]adding a troll weapon that throws the weapon behind you
+- picks up red wine which recovers your health fully but switches your controls
 
 ## Would Be Cool if... And if I had time...
 - [ ] add stage select and a to be continued
@@ -135,3 +163,9 @@ Very low expectations first Twitch stream working on my game using godot! 1 view
 ### 2024/10/12 
 - Completed my player state machine! Feels good to move and maneuver 
 - I got 20 twitch followers! I'm slowly getting used to streaming. Thank you so much everyone for giving advice about gamedev and twitch!
+
+## 2024/10/13
+- I was able to speak with the person who inspired me to make my own game
+
+## 2024/10/19
+- Since I don't have this to be a "forever project" that never gets done, I decided to stop dilly-dallying and set 2014/11/12 to be my due date for the complete of the prototype (v0.1.0)
