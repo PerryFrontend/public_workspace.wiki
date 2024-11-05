@@ -64,10 +64,10 @@ Also, added a State machine design document for the main character using figma: 
     - On GAME OVER screen, if the user selects CONTINUE?!, the game will dedut one continue and start at the beginning of stage
     - On GAME OVER screen, if the user selects "Go Back to Title Screen", send user back to the title screen
 - [ ] Add Music
-  - [ ] Stage 01 Music
+  - [x] Stage 01 Music
   - [ ] Boss Music
-  - [ ] Title Music
-  - [ ] Game Over
+  - [x] Title Music
+  - [x] Game Over
   - [x] Lose game music
 - [ ] Add Sounds
   - [ ] Jump
