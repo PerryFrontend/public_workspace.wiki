@@ -81,6 +81,7 @@ Also, added a State machine design document for the main character using figma: 
 - [ ] After 80% progress, lets make screenshots!
 
 ## Would Be Cool if... And if I had time...
+- [ ] Add basic lore
 - [ ] Dialogue before the start of a stage
 - [ ] Arcade-style opening with cutscenes
 - [ ] Add weapons
