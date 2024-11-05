@@ -79,8 +79,15 @@ Also, added a State machine design document for the main character using figma: 
 - [ ] Add a debug mode so that I can make sure everything is going as planned
 - [ ] Create a WIP Game Title and an elevator pitch for the game
 - [ ] After 80% progress, lets make screenshots!
+- [ ] dust cloud for defeating something
+  - [ ] normal enemy
+  - [ ] Boss
+- [ ] add spawn points for enemies on stage (might need to make a component for this?)
+- [ ] Prevent zombies from falling off stage
+
 
 ## Would Be Cool if... And if I had time...
+- [ ] add stage select and a to be continued
 - [ ] Add basic lore
 - [ ] Dialogue before the start of a stage
 - [ ] Arcade-style opening with cutscenes
