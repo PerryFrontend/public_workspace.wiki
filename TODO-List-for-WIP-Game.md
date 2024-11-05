@@ -41,18 +41,9 @@ Also, added a State machine design document for the main character using figma: 
   - [x] Medusa head
   - [x] Red Armerer
   - [x] Bee that fly and chase player
-  - [ ] Boss 1
-  - [ ] Short enemy (for crouch attack)
+  - [x] Boss 1
+  - [ ] [Next time!!] ~Short enemy (for crouch attack)~
   - [x] Zombies (forever spawning)
-- [ ] Add weapons
-  - [ ] Make weapons pickup-able
-  - [ ] add lance
-  - [ ] Castlevania whip
-  - [ ] Sword
-  - [ ] Troll weapon 1 (Weapon that throws backwards)
-  - [ ] Troll weapon 2
-  - [ ] Troll enemy spells
-    - [ ] An attack spell that switches your direction inputs
 - [ ] Tilemap Stage
   - [ ] design a proper stage 1
   - [ ] Add pillars to jump on to test jump accuracy and game feel
@@ -72,24 +63,33 @@ Also, added a State machine design document for the main character using figma: 
   - [ ] If player loses all lives, display GAME OVER screen
     - On GAME OVER screen, if the user selects CONTINUE?!, the game will dedut one continue and start at the beginning of stage
     - On GAME OVER screen, if the user selects "Go Back to Title Screen", send user back to the title screen
-- [ ] Add SFX to animation
-  - [ ] jump
-  - [ ] throw
-  - [x] enemy hit
-  - [ ] metal object hit clank
 - [ ] Add Music
-  - [ ] Stage Music
+  - [ ] Stage 01 Music
+  - [ ] Boss Music
+  - [ ] Title Music
+  - [ ] Game Over
   - [x] Lose game music
+- [ ] Add Sounds
+  - [ ] Jump
+  - [ ] Player gets hit
+  - [ ] Weapon Throw
+  - [ ] Enemy Death sound (dust cloud explosion)
+  - [ ] Weapon Throw
+  - [x] Pause sound
 - [ ] Add a debug mode so that I can make sure everything is going as planned
-  - [ ] When player hits konami code, display debug mode (↑ ↑ ↓ ↓ ← → ← → B A)
 - [ ] Create a WIP Game Title and an elevator pitch for the game
 - [ ] After 80% progress, lets make screenshots!
-- [ ] polish up the player movement 
-  - [ ] when holding left and right...
-  - [ ] when mashing the throwing weapons standing up and then hit crouch while standing...
-  - [ ] Pause for a moment when double jumping
 
-## Would Be Cool if...
+## Would Be Cool if... And if I had time...
+- [ ] Add weapons
+  - [ ] Make weapons pickup-able
+  - [ ] add lance
+  - [ ] Castlevania whip
+  - [ ] Sword
+  - [ ] Troll weapon 1 (Weapon that throws backwards)
+  - [ ] Troll weapon 2
+  - [ ] Troll enemy spells
+    - [ ] An attack spell that switches your direction inputs
 - [ ] Make a WIP game name
 - [x] Add State machine
 - [ ] Add controller support
@@ -103,6 +103,10 @@ Also, added a State machine design document for the main character using figma: 
 - [ ] Allow player one Prince of Persia: Sands of Time-like per stage
 - [ ] Add load/save logic which will go back to previously played stage
 - [ ] When defeating an enemy, the Wilhelm Scream plays (Only in dev mode, maybe?)
+- [ ] polish up the player movement 
+  - [ ] when holding left and right...
+  - [ ] when mashing the throwing weapons standing up and then hit crouch while standing...
+  - [ ] Pause for a moment when double jumping
 
 ## Other 
 - Version Control, releases, and tags with github
