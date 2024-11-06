@@ -165,7 +165,7 @@ Very low expectations first Twitch stream working on my game using godot! 1 view
 - I got 20 twitch followers! I'm slowly getting used to streaming. Thank you so much everyone for giving advice about gamedev and twitch!
 
 ### 2024/10/13
-- I was able to speak with the person who inspired me to make my own game
+- I was able to speak with and thank the person who inspired me to start making my own game ＼(^o^)／
 
 ### 2024/10/19
 - Since I don't have this to be a "forever project" that never gets done, I decided to stop dilly-dallying and set 2014/11/12 to be my due date for the complete of the prototype (v0.1.0)
