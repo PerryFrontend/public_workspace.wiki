@@ -113,6 +113,8 @@ Also, added a State machine design document for the main character using figma: 
 - [scrap]adding a whip weapon 
 - [scrap]adding a troll weapon that throws the weapon behind you
 - picks up red wine which recovers your health fully but switches your controls
+- [ ] Add a Thank you for playing screen - similar to [Here](https://youtu.be/4vhD7ABCYso?si=B_1CStdHfKTiwskL) at 21:26
+- [ ] make a "go to next stage" area. Song changes as you approach it. Might need a ladder 🤔
 
 ## Would Be Cool if... And if I had time...
 - [ ] add stage select and a to be continued
