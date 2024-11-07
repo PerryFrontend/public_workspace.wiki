@@ -47,6 +47,7 @@ Also, added a State machine design document for the main character using figma: 
 - [ ] Tilemap Stage
   - [ ] design a proper stage 1
   - [ ] Add pillars to jump on to test jump accuracy and game feel
+- [ ] boss needs polish during boss battle
 - [ ] HUD
   - [ ] Show a lives counter
 - [ ] Make a Management System
@@ -77,15 +78,17 @@ Also, added a State machine design document for the main character using figma: 
   - [ ] Weapon Throw
   - [x] Pause sound
 - [ ] Add a debug mode so that I can make sure everything is going as planned
-- [ ] Create a WIP Game Title and an elevator pitch for the game
-- [ ] After 80% progress, lets make screenshots!
+- [ ] Create a WIP Game Title
+- make an elevator pitch for the game
+- [ ] After 80% progress, lets make screenshots to add to Wiki
 - [ ] dust cloud for defeating something
   - [ ] normal enemy
   - [ ] Boss
 - [ ] add spawn points for enemies on stage (might need to make a component for this?)
-- [ ] Prevent zombies from falling off stage
 
 ## Bonus:
+- [ ] Prevent zombies from falling off stage
+- add check points
 - make platforms going in a circle to navigate through
 - prevent zombies from walking off edge
 - to be continued screen
