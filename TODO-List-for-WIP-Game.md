@@ -113,7 +113,7 @@ Also, added a State machine design document for the main character using figma: 
 - [scrap]adding a whip weapon 
 - [scrap]adding a troll weapon that throws the weapon behind you
 - picks up red wine which recovers your health fully but switches your controls
-- [ ] Add a Thank you for playing screen - similar to [Here](https://youtu.be/4vhD7ABCYso?si=B_1CStdHfKTiwskL) at 21:26
+- [ ] Add a Thank you for playing screen - similar to [Here](https://youtu.be/4vhD7ABCYso?si=B_1CStdHfKTiwskL) at 21:26. Also show it when you select "go back to title screen" and add a QR code to the questionnaire"asking for their discord Id or social media contact link
 - [ ] make a "go to next stage" area. Song changes as you approach it. Might need a ladder 🤔
 
 ## Would Be Cool if... And if I had time...
