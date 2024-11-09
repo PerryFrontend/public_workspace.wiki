@@ -78,6 +78,7 @@ Also, added a State machine design document for the main character using figma: 
   - [ ] Weapon Throw
   - [x] Pause sound
 - [ ] Add a debug mode so that I can make sure everything is going as planned
+- if not in debug mode, hide state names
 - [ ] Create a WIP Game Title
 - make an elevator pitch for the game
 - [ ] After 80% progress, lets make screenshots to add to Wiki
@@ -85,14 +86,16 @@ Also, added a State machine design document for the main character using figma: 
   - [ ] normal enemy
   - [ ] Boss
 - [ ] add spawn points for enemies on stage (might need to make a component for this?)
+- add check points
+- stage select for stage two
+- after defeating the boss: Next, cut scene starts. the player walks off screen and fade to black
 
 ## Bonus:
+- add an input command that displays the player's inputs for debugging
 - [ ] Prevent zombies from falling off stage
-- add check points
 - make platforms going in a circle to navigate through
 - prevent zombies from walking off edge
 - to be continued screen
-- stage select for stage two
 - button setup like in fighting games
 - pause menu with an options for buttons and screen and go to title screen
 - alt enter makes the game full screen?
@@ -100,7 +103,6 @@ Also, added a State machine design document for the main character using figma: 
 - make metal Medusa that can't die and does a clank sound when hit with a weapon 
 - when boss starts, lock screen so that player can't go all the way back
 - add a teaser for after defeating the boss, pick between two paths. Easy and hard stage, like Castlevania 3
-- street defeating the boss: Next, cut scene starts. the player walks off screen and fade to black
 - mini-boss: firebrand
   - he is sleeping
   - if hit, HE IS A HUGE PROBLEM 
