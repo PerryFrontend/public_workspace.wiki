@@ -89,6 +89,9 @@ Also, added a State machine design document for the main character using figma: 
 - add check points
 - stage select for stage two
 - after defeating the boss: Next, cut scene starts. the player walks off screen and fade to black
+- make a 3 or 5 minute game 
+-add checkpoints
+-add 2 or 3 hit points
 
 ## Bonus:
 - add an input command that displays the player's inputs for debugging
