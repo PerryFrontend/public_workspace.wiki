@@ -126,6 +126,8 @@ Also, added a State machine design document for the main character using figma: 
 - [ ] make a "go to next stage" area. Song changes as you approach it. Might need a ladder 🤔
 
 ## Would Be Cool if... And if I had time...
+- [ ] a tutorial like in old arcade games
+- [ ] like 50 random weapons that you get when opening treasure chest
 - [ ] add stage select and a to be continued
 - [ ] Add basic lore
 - [ ] Dialogue before the start of a stage
