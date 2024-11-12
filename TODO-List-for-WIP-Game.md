@@ -32,6 +32,10 @@ Also, added a State machine design document for the main character using figma: 
   - [x] Crouching
   - [x] Throw weapon
   - [x] Crouch throw weapon
+- [x] Add State machine
+  - [x] Player
+  - [x] Enemies
+  - [x] Boss
 - [x] Add enemy functionality
   - [x] Attack
   - [x] Idle
@@ -44,29 +48,29 @@ Also, added a State machine design document for the main character using figma: 
   - [x] Boss 1
   - [ ] [Next time!!] ~Short enemy (for crouch attack)~
   - [x] Zombies (forever spawning)
-- [ ] Tilemap Stage
-  - [ ] design a proper stage 1
-  - [ ] Add pillars to jump on to test jump accuracy and game feel
+- [x] Tilemap Stage
+  - [x] design a proper stage 1
+  - [x] Add pillars to jump on to test jump accuracy and game feel
 - [ ] boss needs polish during boss battle
-- [ ] HUD
-  - [ ] Show a lives counter
+- [x] HUD
+  - [x] Show a lives counter
 - [ ] Make a Management System
   - [ ] Need to add: 
     - [ ] lives counter
     - [ ] continues counter
     - [ ] weapon on screen counter
-    - [ ] lives counter
+    - [x] lives counter
   - [ ] Add a continues counter
-- [ ] Game logic
+- [x] Game logic
   - [x] If player falls to the abyss, LOSE!
   - [x] If player gets hit by enemy, LOSE!
   - [x] If weapon hits enemy, remove enemy and weapon
-  - [ ] If player loses all lives, display GAME OVER screen
-    - On GAME OVER screen, if the user selects CONTINUE?!, the game will dedut one continue and start at the beginning of stage
-    - On GAME OVER screen, if the user selects "Go Back to Title Screen", send user back to the title screen
-- [ ] Add Music
+  - [x] If player loses all lives, display GAME OVER screen
+    - [x] On GAME OVER screen, if the user selects CONTINUE?!, the game will dedut one continue and start at the beginning of stage
+    - [x] On GAME OVER screen, if the user selects "Go Back to Title Screen", send user back to the title screen
+- [x] Add Music
   - [x] Stage 01 Music
-  - [ ] Boss Music
+  - [x] Boss Music
   - [x] Title Music
   - [x] Game Over
   - [x] Lose game music
@@ -77,51 +81,47 @@ Also, added a State machine design document for the main character using figma: 
   - [ ] Enemy Death sound (dust cloud explosion)
   - [ ] Weapon Throw
   - [x] Pause sound
-- [ ] Add a debug mode so that I can make sure everything is going as planned
-- if not in debug mode, hide state names
-- [ ] Create a WIP Game Title
-- make an elevator pitch for the game
+- [x] Add a debug mode so that I can make sure everything is going as planned
+- [x] if not in debug mode, hide state names
+- [x] Create a WIP Game Title
+- [ ] make an elevator pitch for the game
 - [ ] After 80% progress, lets make screenshots to add to Wiki
 - [ ] dust cloud for defeating something
   - [ ] normal enemy
   - [ ] Boss
-- [ ] add spawn points for enemies on stage (might need to make a component for this?)
-- add check points
+- [x] add spawn points for enemies on stage (might need to make a component for this?)
+- [x] add check points
 - stage select for stage two
-- after defeating the boss: Next, cut scene starts. the player walks off screen and fade to black
-- make a 3 or 5 minute game 
--add 1 checkpoint
--add 2 hp
-- 
+- [x] after defeating the boss: Next, cut scene starts. the player walks off screen and fade to black
+- [x] make a 3 or 5 minute game 
+- [ ] add 2 hp
 
 ## Bonus:
-- add an input command that displays the player's inputs for debugging
-- [ ] Prevent zombies from falling off stage
-- make platforms going in a circle to navigate through
-- prevent zombies from walking off edge
-- to be continued screen
-- button setup like in fighting games
-- pause menu with an options for buttons and screen and go to title screen
-- alt enter makes the game full screen?
-- points counter 
-- make metal Medusa that can't die and does a clank sound when hit with a weapon 
-- when boss starts, lock screen so that player can't go all the way back
-- add a teaser for after defeating the boss, pick between two paths. Easy and hard stage, like Castlevania 3
-- mini-boss: firebrand
-  - he is sleeping
-  - if hit, HE IS A HUGE PROBLEM 
-  - similar to the witch
-  - have him spawn between 20 different locations 
-- make player have 2 health points and change clothes after getting hit 
-- a potion you drink that reverses your controls 
-- after godot logo, display a "made by PerryFrontend" logo
-- boss stage with camera locked. After boss fight, orb falls down and web collected, player walks off and screen fades
-- after defeating boss, key drops down. Main character walks forward and screen fades away 
-- screen transition jumping between scenes 
-- add a stage intro of arthur jumping over something with double jump🙏
-- [scrap]adding a whip weapon 
-- [scrap]adding a troll weapon that throws the weapon behind you
-- picks up red wine which recovers your health fully but switches your controls
+- [ ] add an input command that displays the player's inputs for debugging
+- [x] Prevent zombies from falling off stage
+- [ ] make platforms going in a circle to navigate through
+- [ ] to be continued screen
+- [ ] button setup like in fighting games
+- [ ] pause menu with an options for buttons and screen and go to title screen
+- [ ] points counter 
+- [ ] make metal Medusa that can't die and does a clank sound when hit with a weapon 
+- [x] when boss starts, lock screen so that player can't go all the way back
+- [ ] add a teaser for after defeating the boss, pick between two paths. Easy and hard stage, like Castlevania 3
+- [ ] mini-boss: firebrand
+  - [ ] he is sleeping
+  - [ ] if hit, HE IS A HUGE PROBLEM 
+  - [ ] similar to the witch
+  - [ ] have him spawn between 20 different locations 
+- [ ] make player have 2 health points and change clothes after getting hit 
+- [ ] a potion you drink that reverses your controls 
+- [ ] after godot logo, display a "made by PerryFrontend" logo
+- [ ] boss stage with camera locked. After boss fight, orb falls down and web collected, player walks off and screen fades
+- [ ] after defeating boss, key drops down. Main character walks forward and screen fades away 
+- [ ] screen transition jumping between scenes 
+- [ ] add a stage intro of arthur jumping over something with double jump🙏
+- [ ] adding a whip weapon 
+- [ ] adding a troll weapon that throws the weapon behind you
+- [ ] picks up red wine which recovers your health fully but switches your controls
 - [ ] Add a Thank you for playing screen - similar to [Here](https://youtu.be/4vhD7ABCYso?si=B_1CStdHfKTiwskL) at 21:26. Also show it when you select "go back to title screen" and add a QR code to the questionnaire"asking for their discord Id or social media contact link
 - [ ] make a "go to next stage" area. Song changes as you approach it. Might need a ladder 🤔
 
@@ -141,16 +141,16 @@ Also, added a State machine design document for the main character using figma: 
   - [ ] Troll weapon 2
   - [ ] Troll enemy spells
     - [ ] An attack spell that switches your direction inputs
-- [ ] Make a WIP game name
-- [x] Add State machine
-- [ ] Add controller support
 - [ ] Add Michael Jackson sprite from Sega Genesis
-- [ ] Make a Game Design Document
+- [ ] ~Make a Game Design Document~
 - [ ] Add a Stage 1 Boss Character (Michael Jackson????)
-- [ ] Menus
-  - [ ] Start menu
+- [x] Add controller support
+- [x] Menus
+  - [x] Start menu
   - [ ] Pause menu
-- [ ] Parallax scrolling
+  - [x] Thanks for playing
+  - [x] Game over menu
+- [x] Parallax scrolling
 - [ ] Allow player one Prince of Persia: Sands of Time-like per stage
 - [ ] Add load/save logic which will go back to previously played stage
 - [ ] When defeating an enemy, the Wilhelm Scream plays (Only in dev mode, maybe?)
@@ -182,3 +182,7 @@ Very low expectations first Twitch stream working on my game using godot! 1 view
 
 ### 2024/10/19
 - Since I don't have this to be a "forever project" that never gets done, I decided to stop dilly-dallying and set 2014/11/12 to be my due date for the complete of the prototype (v0.1.0)
+
+### 2024/11/13
+- Finally finished prototype v0.1.0 but still VERY VERY VERY rough
+- I completely overestimated how much I will get completed. Gamedev is tough.
