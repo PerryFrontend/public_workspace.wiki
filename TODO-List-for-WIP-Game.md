@@ -159,6 +159,8 @@ Also, added a State machine design document for the main character using figma: 
   - [ ] when mashing the throwing weapons standing up and then hit crouch while standing...
   - [ ] Pause for a moment when double jumping
 - [ ] Think about the philosophy for the game 🤔🤔🤔 
+- [ ] if player collects vodka, adds drunk mode
+- [ ] if a stage that requires light, make light sources available. Only facing direction is viewable like that one zombie game
 
 ## Other 
 - Version Control, releases, and tags with github
