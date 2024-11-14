@@ -84,7 +84,6 @@ Also, added a State machine design document for the main character using figma: 
   - [ ] Boss
 - [x] add spawn points for enemies on stage (might need to make a component for this?)
 - [x] add check points
-- stage select for stage two
 - [x] after defeating the boss: Next, cut scene starts. the player walks off screen and fade to black
 - [x] make a 3 or 5 minute game 
 - [x] Prevent zombies from falling off stage
