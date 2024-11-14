@@ -143,6 +143,10 @@ Also, added a State machine design document for the main character using figma: 
   - [ ] after defeating boss, key drops down. Main character walks forward and screen fades away 
   - [ ] Add the "tink" sound to things that are undamagable
   - [ ] Add ladder climbing for player
+  - [ ] polish up the player movement 
+    - [ ] when holding left and right...
+    - [ ] when mashing the throwing weapons standing up and then hit crouch while standing...
+  - [ ] Pause for a moment when double jumping
 - [ ] Add enemies
   - [ ] make metal Medusa that can't die and does a clank sound when hit with a weapon 
   - [ ] Add big enemy 
@@ -197,6 +201,7 @@ Also, added a State machine design document for the main character using figma: 
   - [ ] Game Title logo 
   - [ ] Game Icon Icon
 
+
 ## Bonus:
 - [ ] boss stage with camera locked. After boss fight, orb falls down and web collected, player walks off and screen fades
 - [ ] screen transition jumping between scenes 
@@ -237,10 +242,6 @@ Also, added a State machine design document for the main character using figma: 
 - [ ] Allow player one Prince of Persia: Sands of Time-like per stage
 - [ ] Add load/save logic which will go back to previously played stage
 - [ ] When defeating an enemy, the Wilhelm Scream plays (Only in dev mode, maybe?)
-- [ ] polish up the player movement 
-  - [ ] when holding left and right...
-  - [ ] when mashing the throwing weapons standing up and then hit crouch while standing...
-  - [ ] Pause for a moment when double jumping
 - [ ] Think about the philosophy for the game 🤔🤔🤔 
 - [ ] if player collects vodka, adds drunk mode
 - [ ] if a stage that requires light, make light sources available. Only facing direction is viewable like that one zombie game
