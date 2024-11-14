@@ -1,4 +1,4 @@
-# Ghosts 'n Goblins Inspired Game (超魔界村)
+# Ghosts 'n Goblins Inspired Game (Knights 'n Phantoms)
 
 <img width="694" alt="deleteme" src="https://github.com/user-attachments/assets/8e177d6b-616f-4917-984d-64c11744c577">
 
@@ -14,11 +14,15 @@ I'm mainly a frontend developer so I've never had the opportunity to learn how t
 
 Also, added a State machine design document for the main character using figma: https://www.figma.com/board/fgZNlvGjQ4IUodw0UtE1vd/User-Flow-Diagram?node-id=0-1&node-type=canvas&t=DrDllv49SRuGgHZD-0
 
-## Goal
+# About Phase 1
 
+- Timeline: 2 months (2024/9 to 2024/11)
+
+## Goal for Phase 1
 - To make one stage that is playable with a start and end
+- It will be a protoype of the game. It will be using borrowed assets to see if I can actually make a game.
 
-# TODO (Current Progress)
+## Phase 1 TODO List for Prototype
 
 ## MUST
 
@@ -51,16 +55,10 @@ Also, added a State machine design document for the main character using figma: 
 - [x] Tilemap Stage
   - [x] design a proper stage 1
   - [x] Add pillars to jump on to test jump accuracy and game feel
-- [ ] boss needs polish during boss battle
 - [x] HUD
   - [x] Show a lives counter
-- [ ] Make a Management System
-  - [ ] Need to add: 
-    - [ ] lives counter
-    - [ ] continues counter
-    - [ ] weapon on screen counter
-    - [x] lives counter
-  - [ ] Add a continues counter
+- [x] Make a Management System
+  - [x] lives counter
 - [x] Game logic
   - [x] If player falls to the abyss, LOSE!
   - [x] If player gets hit by enemy, LOSE!
@@ -74,12 +72,7 @@ Also, added a State machine design document for the main character using figma: 
   - [x] Title Music
   - [x] Game Over
   - [x] Lose game music
-- [ ] Add Sounds
-  - [ ] Jump
-  - [ ] Player gets hit
-  - [ ] Weapon Throw
-  - [ ] Enemy Death sound (dust cloud explosion)
-  - [ ] Weapon Throw
+- [x] Add Sounds
   - [x] Pause sound
 - [x] Add a debug mode so that I can make sure everything is going as planned
 - [x] if not in debug mode, hide state names
@@ -94,57 +87,9 @@ Also, added a State machine design document for the main character using figma: 
 - stage select for stage two
 - [x] after defeating the boss: Next, cut scene starts. the player walks off screen and fade to black
 - [x] make a 3 or 5 minute game 
-- [ ] add 2 hp
-
-## Bonus:
-- [ ] add an input command that displays the player's inputs for debugging
 - [x] Prevent zombies from falling off stage
-- [ ] make platforms going in a circle to navigate through
-- [ ] to be continued screen
-- [ ] button setup like in fighting games
-- [ ] pause menu with an options for buttons and screen and go to title screen
-- [ ] points counter 
-- [ ] make metal Medusa that can't die and does a clank sound when hit with a weapon 
 - [x] when boss starts, lock screen so that player can't go all the way back
-- [ ] add a teaser for after defeating the boss, pick between two paths. Easy and hard stage, like Castlevania 3
-- [ ] mini-boss: firebrand
-  - [ ] he is sleeping
-  - [ ] if hit, HE IS A HUGE PROBLEM 
-  - [ ] similar to the witch
-  - [ ] have him spawn between 20 different locations 
-- [ ] make player have 2 health points and change clothes after getting hit 
-- [ ] a potion you drink that reverses your controls 
-- [ ] after godot logo, display a "made by PerryFrontend" logo
-- [ ] boss stage with camera locked. After boss fight, orb falls down and web collected, player walks off and screen fades
-- [ ] after defeating boss, key drops down. Main character walks forward and screen fades away 
-- [ ] screen transition jumping between scenes 
-- [ ] add a stage intro of arthur jumping over something with double jump🙏
-- [ ] adding a whip weapon 
-- [ ] adding a troll weapon that throws the weapon behind you
-- [ ] picks up red wine which recovers your health fully but switches your controls
-- [ ] Add a Thank you for playing screen - similar to [Here](https://youtu.be/4vhD7ABCYso?si=B_1CStdHfKTiwskL) at 21:26. Also show it when you select "go back to title screen" and add a QR code to the questionnaire"asking for their discord Id or social media contact link
-- [ ] make a "go to next stage" area. Song changes as you approach it. Might need a ladder 🤔
-- [ ] merge, release, and tag this version of the game
-
-## Would Be Cool if... And if I had time...
-- [ ] a tutorial like in old arcade games
-- [ ] like 50 random weapons that you get when opening treasure chest
-- [ ] add stage select and a to be continued
-- [ ] Add basic lore
-- [ ] Dialogue before the start of a stage
-- [ ] Arcade-style opening with cutscenes
-- [ ] Add weapons
-  - [ ] Make weapons pickup-able
-  - [ ] add lance
-  - [ ] Castlevania whip
-  - [ ] Sword
-  - [ ] Troll weapon 1 (Weapon that throws backwards)
-  - [ ] Troll weapon 2
-  - [ ] Troll enemy spells
-    - [ ] An attack spell that switches your direction inputs
-- [ ] Add Michael Jackson sprite from Sega Genesis
-- [ ] ~Make a Game Design Document~
-- [ ] Add a Stage 1 Boss Character (Michael Jackson????)
+- [x] Add a Stage 1 Boss Character
 - [x] Add controller support
 - [x] Menus
   - [x] Start menu
@@ -152,6 +97,143 @@ Also, added a State machine design document for the main character using figma: 
   - [x] Thanks for playing
   - [x] Game over menu
 - [x] Parallax scrolling
+- [x] Add a Thank you for playing screen - similar to [Here](https://youtu.be/4vhD7ABCYso?si=B_1CStdHfKTiwskL) at 21:26. Also show it when you select "go back to title screen" and add a QR code to the questionnaire"asking for their discord Id or social media contact link
+
+# About Phase 2
+
+- Timeline: 2 months (2024/12 to 2025/2)
+
+## Goal for Phase 2
+- To add 10 weapons
+- To polish a ton of things (example: enemies, fix known bugs, etc)
+  
+## Phase 2 TODO List for Prototype
+
+## MUST
+- [ ] HUD
+  - [ ] Add 5 minute timer
+- [ ] add 2 hp
+  - [ ] if player gets hit, make them flash and put them in an invulnerable state
+- [ ] rework the lovezone
+  - [ ] there should be two types of enemy hurtboxes
+    - [ ] one that kills you in one hit (hazards, falling to the abyss, etc)
+    - [ ] one that takes 1 HP
+- [ ] add 10 weapons
+  - [ ] lance
+    - slow
+    - only 2 on screen at a time
+  - [ ] bow
+    - shoots upward
+    - only two at a time
+  - [ ] 
+- [ ] add items which appear after defeating enemies but make them rare... I don't want people farming...
+  - [ ] items DO NOT disappear (including weapons)
+  - [ ] red wine
+    - heals player
+    - makes them drunk so it will reverse their controls
+  - [ ] rare item that let's you reverse time if you die
+    - [ ] icon appears in the HUD if you collect it
+  - [ ] apple / food???
+    - heals player
+- [ ] add chests
+  - [ ] when opening chest, a random weapon appears
+- [ ] polish
+  - [ ] make weapon not able to go through platform and walls
+  - [ ] Enemy Death sound
+  - [ ] after defeating boss, key drops down. Main character walks forward and screen fades away 
+  - [ ] Add the "tink" sound to things that are undamagable
+  - [ ] Add ladder climbing for player
+- [ ] Add enemies
+  - [ ] make metal Medusa that can't die and does a clank sound when hit with a weapon 
+  - [ ] Add big enemy 
+    - [ ] dies after 10 hits
+    - [ ] charges player
+- [ ] Add Sounds
+  - [ ] Jump
+  - [ ] Player gets hit
+  - [ ] Weapon Throw
+  - [ ] Enemy Death sound (dust cloud explosion)
+  - [ ] Weapon Throw
+- [ ] Fix known bugs important
+  - [ ] TODO
+  - [ ] TODO
+  - [ ] TODO
+- [ ] More fun platforming
+- [ ] Make a debug room to test features
+- [ ] add an input command that displays the player's inputs for debugging (I think I saw a godot tutorial on this on youtube)
+- [ ] a tutorial like in old arcade games to show how the game mechanic work. I want to showcase:
+  - [ ] Ask user do they need the tutorial? Yes or no?
+  - [ ] horizontal jump
+  - [ ] vertical jump
+  - [ ] double horizontal jump
+  - [ ] double vertical jump
+  - [ ] weapons (including troll weapons)
+  - [ ] About lose condition in game
+- [ ] add more platforming
+  - [ ] make platforms going in a circle to navigate through
+  - [ ] Make falling platforms that start falling when you walk on them 
+    - [ ] make it like that psylocke stage in X-Men SNES
+- [ ] to be continued screen
+- [ ] add a teaser for after defeating the boss, pick between two paths. Easy and hard stage, like Castlevania 3
+- [ ] Add weapons
+  - [ ] Make weapons pickup-able
+  - [ ] add lance
+  - [ ] Castlevania whip
+  - [ ] Sword
+  - [ ] Troll weapon 1 (Weapon that throws backwards)
+  - [ ] Troll weapon 2 (Weapon that throws upward)
+  - [ ] Boomerang
+  - [ ] Bad weapon (similar to scythe)
+  - [ ] Troll enemy spells
+    - [ ] An attack spell that switches your direction inputs
+- [ ] Having an Options Menu
+  - [ ] Full Screen or Windowed
+  - [ ] Sound / Music
+- [ ] Game remembers the options you select in the Options Menu
+- [ ] Make visual checkpoints
+- [ ] make player have 2 health points and change clothes after getting hit 
+- [ ] Make Assests with Aseprite
+  - [ ] PerryFrontend logo to show after Godot logo appears
+  - [ ] Game Title logo 
+  - [ ] Game Icon Icon
+
+## Bonus:
+- [ ] boss stage with camera locked. After boss fight, orb falls down and web collected, player walks off and screen fades
+- [ ] screen transition jumping between scenes 
+- [ ] add a stage intro of arthur jumping over something with double jump🙏
+- [ ] adding a whip weapon 
+- [ ] adding a troll weapon that throws the weapon behind you
+- [ ] make a "go to next stage" area. Song changes as you approach it. Might need a ladder 🤔
+- [ ] merge, release, and tag this version of the game
+
+## Would Be Cool if... And if I had time...
+- [ ] after godot logo, display a "made by PerryFrontend" logo
+- [ ] pause menu that has an options menu and a "go to title screen"
+- [ ] mini-boss: firebrand
+  - [ ] he is sleeping
+  - [ ] if hit, HE IS A HUGE PROBLEM
+  - [ ] similar to the witch from L4D
+  - [ ] have him spawn between 20 different locations 
+- [ ] button setup like in fighting games
+
+
+## Bugs to Fix
+- [ ] Pressing down while in a area2D switches the collision shapes which causes the bodyEntered function to rerun
+- [ ] After cutscene, player is stuck in place
+- [ ] killing 1 enemy with multiple several weapons messes up the weaponCount counter
+- [ ] Getting killed by an enemy from the top of the main character locks the game
+- [ ] Bee does not go STRAIGHT towards you and gets caught on ledges easily
+- [ ] Pressing forward and jump at the same time does not jump forward :/
+- [ ] 
+- [ ] 
+- [ ] 
+
+## Lore / Story stuff
+- [ ] Add basic lore
+- [ ] Dialogue before the start of a stage
+- [ ] Arcade-style opening with cutscenes
+- [ ] add a to be continued
+- [ ] ~Make a Game Design Document~
 - [ ] Allow player one Prince of Persia: Sands of Time-like per stage
 - [ ] Add load/save logic which will go back to previously played stage
 - [ ] When defeating an enemy, the Wilhelm Scream plays (Only in dev mode, maybe?)
@@ -164,7 +246,7 @@ Also, added a State machine design document for the main character using figma: 
 - [ ] if a stage that requires light, make light sources available. Only facing direction is viewable like that one zombie game
 
 ## Other 
-- Version Control, releases, and tags with github
+- [ ] Version Control, releases, and tags with github
 
 ## Milestones
 
