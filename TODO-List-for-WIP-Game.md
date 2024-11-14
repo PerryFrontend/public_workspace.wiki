@@ -110,6 +110,7 @@ Also, added a State machine design document for the main character using figma: 
 
 ## MUST
 - [ ] HUD
+  - [ ] fix the camera to be similar to GnG and Castlevania
   - [ ] Add 5 minute timer
 - [ ] add 2 hp
   - [ ] if player gets hit, make them flash and put them in an invulnerable state
@@ -223,7 +224,7 @@ Also, added a State machine design document for the main character using figma: 
 - [ ] Getting killed by an enemy from the top of the main character locks the game
 - [ ] Bee does not go STRAIGHT towards you and gets caught on ledges easily
 - [ ] Pressing forward and jump at the same time does not jump forward :/
-- [ ] 
+- [ ] Stage invisible walls are not aligned correctly
 - [ ] 
 - [ ] 
 
