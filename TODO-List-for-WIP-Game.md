@@ -187,6 +187,18 @@ Very low expectations first Twitch stream working on my game using godot! 1 view
 ### 2024/10/19
 - Since I don't have this to be a "forever project" that never gets done, I decided to stop dilly-dallying and set 2014/11/12 to be my due date for the complete of the prototype (v0.1.0)
 
+### 2024/11/12
+- Finally finished prototype v0.1.0 with:
+  - one stage
+  - enemies
+  - boss
+  - playtest survey
+
 ### 2024/11/13
-- Finally finished prototype v0.1.0 but still VERY VERY VERY rough
-- I completely overestimated how much I will get completed. Gamedev is tough.
+
+- Went to an indie developer event where I setup my 2012 Macbook Air and a ps4 controller and had people play my prototype game
+- Things I learned from people playing my game:
+  - My game seems to be difficult for people who are not used to games that require slightly strict precision but it was amazing watching them learn and get better. I love that <3
+  - People who play precision games pick up my game very quickly
+  - Watching people play my game is the best way to get feedback. It was interesting to see how various people approach problem solving throughout the game. I can see why people become game developers.
+- Sidenote: I completely overestimated how much I will get completed. Gamedev is tough but it was very rewarding seeing people play my game while also learning 
