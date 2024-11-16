@@ -4,8 +4,6 @@ I finally compiled the exe for my game! 2 months of work!
 
 If you have time, check it out! You can access the feedback form in the game so please give me any feedback  🙏🙏🙏
 
-# Knights 'n Phantoms v0.1.0
-
 ## How to Run
 
 ### STEP 1:
